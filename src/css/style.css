@@ -72,11 +72,15 @@ body {
   overflow-wrap: break-word;
 }
 
+
 a { color: var(--link); text-decoration-thickness: 2px; text-underline-offset: .2em;
     text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
 a:visited { color: var(--visited); }
 a:hover { background: var(--hover); text-decoration-color: currentColor; }
 a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+a.img { text-decoration: none; }
+a.img:hover { background: transparent; }
+
 /* little arrow on links that leave the site */
 .content a[href^="http"]:not(.btn)::after { content: " \2197"; font-size: .85em; }
 
