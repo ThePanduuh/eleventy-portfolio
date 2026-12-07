@@ -1,0 +1,19 @@
+/* ---- photo gallery: scrolling thumbnail strip + lightbox ---- */
+.content article > .gallery { max-width: none; }
+.gallery { display: flex; gap: .75rem; overflow-x: auto; scroll-snap-type: x proximity; padding: .25rem .25rem .9rem; margin: 1.5rem 0; }
+.gallery a { flex: 0 0 auto; scroll-snap-align: start; line-height: 0; border: 2px solid var(--edge); background: var(--panel); }
+.gallery a:hover, .gallery a:focus-visible { background: var(--hover); box-shadow: 4px 4px 0 var(--edge); }
+.gallery img { display: block; height: 10rem; width: auto; max-width: none; }
+.content .gallery a[href^="http"]::after { content: none; }
+
+.lightbox { padding: 0; width: fit-content; min-width: min(96vw, 22rem); max-width: 96vw; max-height: 96vh; color: var(--fg); background: var(--panel); border: 2px solid var(--edge); box-shadow: 6px 6px 0 var(--edge); }
+.lightbox::backdrop { background: rgba(0,0,0,.75); }
+.lightbox button { font: inherit; font-size: .95rem; cursor: pointer; }
+.lightbox [hidden] { display: none !important; }
+/* the window shrink-wraps the photo; big photos are capped to the screen */
+.lb-figure { margin: 0; padding: 1rem; text-align: center; touch-action: pan-y; user-select: none; }
+.lb-figure img { display: block; margin: 0 auto; width: auto; height: auto; max-width: calc(96vw - 2rem - 4px); max-height: calc(100vh - 11rem); }
+.lb-figure figcaption { margin-top: .5rem; font-size: .9rem; color: var(--muted); }
+.lb-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; padding: .6rem .75rem; background: var(--face); border-top: 2px solid var(--edge); }
+.lb-count { flex: 1; text-align: center; }
+html:has(.lightbox[open]) { overflow: hidden; }   /* page behind stays put while the viewer is open */

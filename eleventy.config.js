@@ -2,6 +2,7 @@ module.exports = function (eleventyConfig) {
   // Copy these straight to the output folder
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/files");
+  eleventyConfig.addPassthroughCopy("src/js");
 
   // {{ date | dateIso }} -> 2026-10-02   |   {{ date | dateReadable }} -> 2 Oct 2026
   eleventyConfig.addFilter("dateIso", (d) => new Date(d).toISOString().slice(0, 10));
