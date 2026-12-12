@@ -1,7 +1,7 @@
 /node_modules
 /public
 CLAUDE.md
-/projects/entries/example-project.md
-/blog/posts/first-post.md
-/projects/drafts
-/blog/drafts
+/src/projects/entries/example-project.md
+/src/blog/posts/first-post.md
+/src/projects/drafts
+/src/blog/drafts
