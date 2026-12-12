@@ -1,0 +1,34 @@
+/* ---- photo gallery: scrolling thumbnail strip + lightbox ---- */
+.content article > .gallery { max-width: none; }
+.gallery { display: flex; gap: .75rem; overflow-x: auto; scroll-snap-type: x proximity; padding: .25rem .25rem .9rem; margin: 1.5rem 0; }
+.gallery a { flex: 0 0 auto; scroll-snap-align: start; line-height: 0; border: 2px solid var(--edge); background: var(--panel); }
+.gallery a:hover, .gallery a:focus-visible { background: var(--hover); box-shadow: 4px 4px 0 var(--edge); }
+.gallery img { display: block; height: 10rem; width: auto; max-width: none; }
+.content .gallery a[href^="http"]::after { content: none; }
+
+.lightbox { padding: 0; width: fit-content; min-width: min(96vw, 22rem); max-width: 96vw; max-height: 96vh; color: var(--fg); background: var(--panel); border: 2px solid var(--edge); box-shadow: 6px 6px 0 var(--edge); }
+.lightbox::backdrop { background: rgba(0,0,0,.75); }
+.lightbox button { font: inherit; font-size: .95rem; cursor: pointer; }
+.lightbox [hidden] { display: none !important; }
+/* the window shrink-wraps the photo; big photos are capped to the screen */
+.lb-figure { margin: 0; padding: 1rem; text-align: center; touch-action: pan-y; user-select: none; }
+.lb-figure img { display: block; margin: 0 auto; width: auto; height: auto; max-width: calc(96vw - 2rem - 4px); max-height: calc(100vh - 11rem); }
+.lb-figure figcaption { margin-top: .5rem; font-size: .9rem; color: var(--muted); }
+.lb-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; padding: .6rem .75rem; background: var(--face); border-top: 2px solid var(--edge); }
+.lb-count { flex: 1; text-align: center; }
+/* Buttons are pinned to the screen, not to the window, so they never move when the photo's size changes.
+   Prev and next sit at the left and right edges; close is far away in the top-right corner. */
+.lb-prev, .lb-next, .lb-close { position: fixed; z-index: 1; }
+.lb-close { top: 1rem; right: 1rem; }
+.lb-prev, .lb-next { top: 50%; transform: translateY(-50%); font-size: 1.2rem; }
+.lb-prev { left: 1rem; }
+.lb-next { right: 1rem; }
+@media (max-width: 40rem) {
+  /* on phones the arrows drop to the bottom corners so they stay off the photo */
+  .lb-prev, .lb-next { top: auto; bottom: .75rem; transform: none; }
+  .lb-prev { left: .75rem; }
+  .lb-next { right: .75rem; }
+  .lb-close { top: .75rem; right: .75rem; }
+  .lb-figure img { max-height: calc(100vh - 14rem); }
+}
+html:has(.lightbox[open]) { overflow: hidden; }   /* page behind stays put while the viewer is open */

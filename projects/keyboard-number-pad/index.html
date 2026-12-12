@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keyboard Number Pad - Joseph DiFeo</title>
+  <meta name="description" content="Personal website: Resume, projects, rambling.">
+  <script>
+    // Theme: dark by default; the visitor's choice is remembered.
+    (function () {
+      var t = "dark";
+      try { t = localStorage.getItem("theme") || "dark"; } catch (e) {}
+      document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/gallery.css">
+  <script src="/js/gallery.js" defer></script>
+</head>
+<body data-section="projects">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="banner">
+    <p><img src="/images/cone.gif" alt="(flashing traffic cone)" style="width: auto; height:2em; vertical-align: bottom"></img> 
+    Thanks for stopping by! This website is under construction, please excuse the mess!
+    <img src="/images/cone.gif" alt="(flashing traffic cone)" style="width: auto; height:2em; vertical-align: bottom">
+    </p>
+  </div>
+  <div class="shell">
+    <aside class="side">
+      <div class="side-head">
+        <p class="site-name"><a href="/">Joseph DiFeo</a></p>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav"><span class="burger" aria-hidden="true"></span><span>menu</span></button>
+      </div>
+      <p class="tag">Professional Tinkerer</p>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/">home</a></li>
+          <li><a href="/about/">about</a></li>
+          <li><a href="/projects/" aria-current="page">projects</a></li>
+          <li><a href="/blog/">blog</a></li>
+          <li><a href="/resume/">resume</a></li>
+          <li><a href="/contact/">contact</a></li>
+        </ul>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="true" hidden>[x] dark mode</button>
+      </nav>
+      <p class="side-mail"><a href="mailto:josephpdifeo@gmail.com">josephpdifeo@gmail.com</a></p>
+    </aside>
+    <main id="main" class="panel">
+      <nav class="titlebar" aria-label="Breadcrumb">
+        <a href="/">josephdifeo</a>
+        <a href="/projects/">projects</a>
+        <a href="/projects/keyboard-number-pad/" aria-current="page">keyboard-number-pad</a>
+      </nav>
+      <div class="content">
+        <article>
+  <h1>Keyboard Number Pad</h1>
+  <p class="meta">
+    <time datetime="2026-12-05">5 Dec 2026</time> | Solidworks, KiCad, QMK
+  </p>
+  
+  <h2>Overview</h2>
+<p>This project is originally from late 2022. It's a good example of learning something new, by using resources and asking questions, to reach a goal. In this case, I designed a PCB knowing little about PCB design as I am traditionally more mechanically inclined. I was able to combine mechanical design, PCB design, and software/firmware to program the PCB into a functional keyboard number pad.</p>
+<p>Creating a keyboard was a goal of mine, but the prototype cost can be prohibitively expensive. Some friends were discussing availability of polycarbonate number pads and how there were only a few designs that existed. I knew this would be a great project to test my mechanical design abilities and showcase some of my keyboard design ideas in a smaller, more affordable form factor.</p>
+<p>There were only a couple constraints:</p>
+<ul>
+<li>the case will be made out of polycarbonate</li>
+<li>use a PCB that was on-hand from another hobby member</li>
+</ul>
+<p>The rest was up to me. Design wise, I essentially shrank down a keyboard I had already been working on.</p>
+<p>I don't recall exactly why, but I ended up learning how to design a PCB myself and ordered a small run of them to use for my prototype. I also wrote the firmware to flash to the microcontroller using QMK, which is an open-source C-based keyboard firmware.</p>
+<p>By the end of this project, I had a prototype of my keyboard design, albeit shrunk down, with a PCB I designed, and it all went together and worked!</p>
+<h2>Gallery</h2>
+<div class="gallery" data-gallery>
+    <a href="/images/projects/keyboard-number-pad/Degenpad.12.jpg"><img src="/images/projects/keyboard-number-pad/Degenpad.12.jpg" alt="Top Render" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/Degenpad.13.jpg"><img src="/images/projects/keyboard-number-pad/Degenpad.13.jpg" alt="Side Render" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/Degenpad.14.jpg"><img src="/images/projects/keyboard-number-pad/Degenpad.14.jpg" alt="Three-Quarter Render" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/DSCF4691.jpg"><img src="/images/projects/keyboard-number-pad/DSCF4691.jpg" alt="Top Photo" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/DSCF4692.jpg"><img src="/images/projects/keyboard-number-pad/DSCF4692.jpg" alt="Side Photo" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/DSCF4694.jpg"><img src="/images/projects/keyboard-number-pad/DSCF4694.jpg" alt="Bottom Photo" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/PCB_1.jpg"><img src="/images/projects/keyboard-number-pad/PCB_1.jpg" alt="First side of PCB" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/PCB_2.jpg"><img src="/images/projects/keyboard-number-pad/PCB_2.jpg" alt="Second side of PCB" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/PCB_3.jpg"><img src="/images/projects/keyboard-number-pad/PCB_3.jpg" alt="Ground planes removed" loading="lazy"></a>
+</div>
+
+</article>
+
+<p><a class="btn" href="/projects/">&larr; back to projects</a></p>
+
+
+      </div>
+    </main>
+  </div>
+  <footer>
+    <p>&copy; Joseph DiFeo. Built with <a href="https://11ty.dev" target="_blank">Eleventy.</a></p>
+  </footer>
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      if (!btn) return;
+      var root = document.documentElement;
+      function paint() {
+        var dark = root.dataset.theme !== "light";
+        btn.setAttribute("aria-pressed", dark);
+        btn.textContent = (dark ? "[x]" : "[ ]") + " dark mode";
+      }
+      btn.hidden = false;
+      paint();
+      btn.addEventListener("click", function () {
+        var next = root.dataset.theme === "light" ? "dark" : "light";
+        root.dataset.theme = next;
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        paint();
+      });
+    })();
+  </script>
+  <script>
+    // Burger menu (phones only; on desktop the nav is always visible)
+    (function () {
+      var btn = document.getElementById("menu-toggle");
+      var nav = document.getElementById("site-nav");
+      if (!btn || !nav) return;
+      function set(open) {
+        nav.classList.toggle("open", open);
+        btn.setAttribute("aria-expanded", open);
+      }
+      btn.addEventListener("click", function () { set(!nav.classList.contains("open")); });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && nav.classList.contains("open")) { set(false); btn.focus(); }
+      });
+    })();
+  </script>
+</body>
+</html>
