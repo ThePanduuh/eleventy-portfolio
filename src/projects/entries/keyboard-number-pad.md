@@ -28,9 +28,9 @@ By the end of this project, I had a prototype of my keyboard design, albeit shru
     <a href="/images/projects/keyboard-number-pad/Degenpad.12.jpg"><img src="/images/projects/keyboard-number-pad/Degenpad.12.jpg" alt="Top Render" loading="lazy"></a>
     <a href="/images/projects/keyboard-number-pad/Degenpad.13.jpg"><img src="/images/projects/keyboard-number-pad/Degenpad.13.jpg" alt="Side Render" loading="lazy"></a>
     <a href="/images/projects/keyboard-number-pad/Degenpad.14.jpg"><img src="/images/projects/keyboard-number-pad/Degenpad.14.jpg" alt="Three-Quarter Render" loading="lazy"></a>
-    <a href="/images/projects/keyboard-number-pad/DSCF4691.jpg"><img src="/images/projects/keyboard-number-pad/DSCF4691.jpg" alt="Top Photo" loading="lazy"></a>
-    <a href="/images/projects/keyboard-number-pad/DSCF4692.jpg"><img src="/images/projects/keyboard-number-pad/DSCF4692.jpg" alt="Side Photo" loading="lazy"></a>
-    <a href="/images/projects/keyboard-number-pad/DSCF4694.jpg"><img src="/images/projects/keyboard-number-pad/DSCF4694.jpg" alt="Bottom Photo" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/DSCF4691.JPG"><img src="/images/projects/keyboard-number-pad/DSCF4691.JPG" alt="Top Photo" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/DSCF4692.JPG"><img src="/images/projects/keyboard-number-pad/DSCF4692.JPG" alt="Side Photo" loading="lazy"></a>
+    <a href="/images/projects/keyboard-number-pad/DSCF4694.JPG"><img src="/images/projects/keyboard-number-pad/DSCF4694.JPG" alt="Bottom Photo" loading="lazy"></a>
     <a href="/images/projects/keyboard-number-pad/PCB_1.jpg"><img src="/images/projects/keyboard-number-pad/PCB_1.jpg" alt="First side of PCB" loading="lazy"></a>
     <a href="/images/projects/keyboard-number-pad/PCB_2.jpg"><img src="/images/projects/keyboard-number-pad/PCB_2.jpg" alt="Second side of PCB" loading="lazy"></a>
     <a href="/images/projects/keyboard-number-pad/PCB_3.jpg"><img src="/images/projects/keyboard-number-pad/PCB_3.jpg" alt="Ground planes removed" loading="lazy"></a>
