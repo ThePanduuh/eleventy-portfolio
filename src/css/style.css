@@ -23,8 +23,8 @@
   --d-blog: #b34700;     /* burnt orange */
   --d-resume: #800000;   /* maroon */
   --d-contact: #404040;  /* charcoal */
-
-  --font: "Courier New", Courier, ui-monospace, monospace;
+  --font-body: 'Verdana', Tahoma, sans-serif;
+  --font-ui: "Courier New", Courier, ui-monospace, monospace;
   --shell: 76rem;       /* max total width on desktop */
   --side: 15rem;
 }
@@ -39,6 +39,10 @@
   --face: #2e2b28; --bevel-hi: #504b46; --bevel-lo: #0d0c0b;
   --nav-mix: 30%;
   --d-home: #2d2da8; --d-contact: #555555;  /* the light originals vanish on dark */
+}
+
+.titlebar, .breadcrumbs, nav, .banner {
+  font-family: var(--font-ui)
 }
 
 /* <body data-section="..."> is set in base.njk */
@@ -68,7 +72,7 @@ body {
   padding: 1rem clamp(.75rem, 3vw, 2rem) 1rem;
   background: var(--page);
   color: var(--fg);
-  font: 1rem/1.6 var(--font);
+  font: 1rem/1.6 var(--font-body);
   overflow-wrap: break-word;
 }
 
@@ -165,7 +169,7 @@ h1, h2, h3 { line-height: 1.25; margin: 1.8em 0 .5em; }
 h1 { font-size: 1.7rem; margin-top: 1rem; padding-bottom: .4rem; border-bottom: 4px double var(--sec); }
 h2 { font-size: 1.25rem; }
 h3 { font-size: 1.05rem; }
-h2::before { content: "## "; color: var(--muted); }
+h2::before { content: "# "; color: var(--muted); }
 
 p, ul, ol, dl { margin: 0 0 1em; }
 ul, ol { padding-left: 1.5rem; }
@@ -218,3 +222,4 @@ footer { max-width: var(--shell); margin: 1.5rem auto 0; color: var(--desk-fg); 
   body { background: #fff; padding: 0; }
   .panel { border: 0; box-shadow: none; }
 }
+

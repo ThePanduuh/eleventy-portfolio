@@ -11,10 +11,10 @@
   dlg.innerHTML =
     '<figure class="lb-figure"><img alt="" draggable="false"><figcaption></figcaption></figure>' +
     '<div class="lb-bar">' +
-    '<button type="button" class="btn lb-prev" aria-label="Previous photo">&larr; prev</button>' +
+    '<button type="button" class="btn lb-prev" aria-label="Previous photo" title="Previous">&larr;</button>' +
     '<span class="lb-count" aria-live="polite"></span>' +
-    '<button type="button" class="btn lb-next" aria-label="Next photo">next &rarr;</button>' +
-    '<button type="button" class="btn lb-close">close</button>' +
+    '<button type="button" class="btn lb-next" aria-label="Next photo" title="Next">&rarr;</button>' +
+    '<button type="button" class="btn lb-close" aria-label="Close viewer" title="Close (Esc)">close [x]</button>' +
     "</div>";
   document.body.appendChild(dlg);
 

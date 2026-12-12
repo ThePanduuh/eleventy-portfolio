@@ -6,6 +6,7 @@ stack: Python, SQLite, Raspberry Pi
 repo: https://github.com/your-handle/example-project
 demo: https://example.com
 ---
+
 ## What it is
 
 A short description of the project and why you built it.

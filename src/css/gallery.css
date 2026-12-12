@@ -16,4 +16,19 @@
 .lb-figure figcaption { margin-top: .5rem; font-size: .9rem; color: var(--muted); }
 .lb-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; padding: .6rem .75rem; background: var(--face); border-top: 2px solid var(--edge); }
 .lb-count { flex: 1; text-align: center; }
+/* Buttons are pinned to the screen, not to the window, so they never move when the photo's size changes.
+   Prev and next sit at the left and right edges; close is far away in the top-right corner. */
+.lb-prev, .lb-next, .lb-close { position: fixed; z-index: 1; }
+.lb-close { top: 1rem; right: 1rem; }
+.lb-prev, .lb-next { top: 50%; transform: translateY(-50%); font-size: 1.2rem; }
+.lb-prev { left: 1rem; }
+.lb-next { right: 1rem; }
+@media (max-width: 40rem) {
+  /* on phones the arrows drop to the bottom corners so they stay off the photo */
+  .lb-prev, .lb-next { top: auto; bottom: .75rem; transform: none; }
+  .lb-prev { left: .75rem; }
+  .lb-next { right: .75rem; }
+  .lb-close { top: .75rem; right: .75rem; }
+  .lb-figure img { max-height: calc(100vh - 14rem); }
+}
 html:has(.lightbox[open]) { overflow: hidden; }   /* page behind stays put while the viewer is open */
