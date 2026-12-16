@@ -75,6 +75,15 @@ body {
   font: 1rem/1.6 var(--font-body);
   overflow-wrap: break-word;
 }
+code { font-family: var(--font-ui); }              /* the Courier monospace stack */
+:not(pre) > code {                               /* inline code only, not code blocks */
+  padding: .1em .35em;
+  background: var(--face);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  font-family: var(--font-ui);
+  overflow-wrap: anywhere;                       /* long snippets wrap on phones */
+}
 
 
 a { color: var(--link); text-decoration-thickness: 2px; text-underline-offset: .2em;
@@ -175,7 +184,6 @@ p, ul, ol, dl { margin: 0 0 1em; }
 ul, ol { padding-left: 1.5rem; }
 img, video { max-width: 100%; height: auto; }
 pre { overflow-x: auto; padding: .75rem; border: 1px solid var(--rule); background: var(--face); }
-code { font-family: inherit; }
 
 .lead { font-size: 1.15rem; }
 .meta { color: var(--muted); font-size: .9rem; margin: 0 0 .5rem; }
